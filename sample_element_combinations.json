@@ -1,0 +1,16 @@
+{
+  "combinations": [
+    {
+      "id": 1,
+      "main_element": "龙凤",
+      "secondary_elements": ["祥云"],
+      "description": "龙凤呈祥，祥云缭绕，寓意吉祥美满。"
+    },
+    {
+      "id": 2,
+      "main_element": "牡丹花",
+      "secondary_elements": ["铜钱"],
+      "description": "牡丹盛开，铜钱环绕，寓意富贵与聚财。"
+    }
+  ]
+}

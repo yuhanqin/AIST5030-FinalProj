@@ -1,0 +1,4 @@
+google-genai
+requests
+Pillow
+volcengine-python-sdk
